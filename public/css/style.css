@@ -1,0 +1,228 @@
+/* =========================================
+   STAYFLOW ELITE - CSS EDICIÓN DEFINITIVA
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #6366f1; 
+    --primary-glow: rgba(99, 102, 241, 0.4);
+    --secondary: #a855f7;
+    --accent: #22d3ee;
+    --manage-btn: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+    --bg-dark: #070b14;
+    --glass: rgba(15, 23, 42, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-main: #f8fafc;
+    --text-dim: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background: var(--bg-dark);
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.18) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(34, 211, 238, 0.12) 0px, transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: var(--text-main);
+    padding: 2rem;
+}
+
+.container { max-width: 1550px; margin: 0 auto; }
+
+/* --- HEADER --- */
+header {
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    padding: 1.2rem 2.5rem;
+    border-radius: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+.logo-icon {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    width: 48px; height: 48px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 14px;
+    box-shadow: 0 0 20px var(--primary-glow);
+}
+
+#result-count {
+    background: rgba(99, 102, 241, 0.15);
+    border: 1px solid var(--primary);
+    padding: 8px 20px;
+    border-radius: 100px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--accent);
+}
+
+/* --- SOLUCIÓN FILTROS INVISIBLES --- */
+input, select, textarea {
+    background: #1e293b !important; /* Fondo sólido oscuro para máxima legibilidad */
+    border: 1px solid var(--glass-border);
+    border-radius: 15px;
+    padding: 14px 18px;
+    color: white !important;
+    width: 100%;
+    margin-bottom: 1.2rem;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 15px var(--primary-glow);
+    outline: none;
+}
+
+/* Estilos de las opciones del select */
+select option {
+    background-color: #0f172a;
+    color: white;
+    padding: 15px;
+}
+
+select optgroup {
+    background-color: #070b14;
+    color: var(--accent);
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/* --- TARJETAS DE PROPIEDAD --- */
+.properties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 2.5rem;
+}
+
+.card {
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 30px;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: var(--primary);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+.card-image {
+    height: 230px;
+    background-size: cover;
+    background-position: center;
+    margin: 12px;
+    border-radius: 22px;
+    position: relative;
+    transition: transform 0.6s ease;
+}
+
+.card:hover .card-image { transform: scale(1.03); }
+
+.city-tag {
+    position: absolute;
+    top: 15px; left: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--accent);
+}
+
+.card-content { padding: 0.5rem 1.8rem 1.8rem 1.8rem; }
+
+.price { font-size: 1.8rem; font-weight: 800; color: white; margin-bottom: 4px; }
+.price small { font-size: 0.8rem; color: var(--text-dim); }
+
+.property-title { font-size: 1.3rem; font-weight: 800; margin-bottom: 8px; color: #fff; }
+
+.address-text { color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 12px; }
+
+.description-text {
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    line-height: 1.6;
+    height: 3.2em;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    margin-bottom: 20px;
+}
+
+/* --- BOTONES DE ACCIÓN --- */
+.card-actions { display: flex; gap: 12px; border-top: 1px solid var(--glass-border); padding-top: 20px; }
+
+.btn-edit {
+    background: var(--manage-btn);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 16px;
+    font-weight: 800;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    flex: 1;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    transition: 0.4s;
+}
+
+.btn-edit:hover {
+    box-shadow: 0 10px 25px rgba(0, 210, 255, 0.4);
+    filter: brightness(1.1);
+}
+
+.btn-delete {
+    background: rgba(244, 63, 94, 0.1);
+    color: #f43f5e;
+    border: 1px solid rgba(244, 63, 94, 0.2);
+    width: 50px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-delete:hover { background: #f43f5e; color: white; }
+
+.btn-manage { /* Botón del formulario lateral */
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white; border: none; padding: 15px; border-radius: 16px;
+    font-weight: 800; width: 100%; cursor: pointer; transition: 0.3s;
+}
+
+.btn-manage:hover { box-shadow: 0 10px 20px var(--primary-glow); filter: brightness(1.1); }
+
+/* --- MODAL --- */
+.modal-overlay {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(15px);
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    display: flex; justify-content: center; align-items: center;
+    z-index: 10000;
+}
+
+.capacity-tag {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px 10px; border-radius: 8px;
+    font-size: 0.75rem; font-weight: 700; color: var(--text-dim);
+}
