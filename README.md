@@ -11,10 +11,10 @@
 ## 🚀 Características Principales
 
 * **Gestión Integral (CRUD):** Registro, edición, visualización y eliminación de propiedades en tiempo real sin recarga de página (AJAX/Fetch API).
-* **Base de Datos Masiva:** Sistema pre-cargado con **300 apartamentos** reales distribuidos en **60 ubicaciones** de España mediante un `DatabaseSeeder` optimizado.
+* **Base de Datos Masiva:** Sistema pre-cargado con **300 apartamentos** reales distribuidos en **muchas ubicaciones** de España mediante un `DatabaseSeeder` optimizado.
 * **Interfaz "Nivel Dios":** * Diseño Dark Mode con efectos de Glassmorphism.
     * Filtros dinámicos por ciudad y provincia.
-    * Sistema de imágenes inteligentes: cada propiedad muestra una fotografía de interior única mediante `LoremFlickr` integrado.
+    * Sistema de imágenes inteligentes: cada propiedad muestra una fotografía de interior única.
 * **Experiencia de Usuario (UX):** Micro-interacciones en botones, estados de hover neón y carga asíncrona de datos.
 
 ## 🛠️ Stack Tecnológico
@@ -57,6 +57,7 @@ Dashboard Principal: Vista de rejilla con tarjetas de propiedades y panel de fil
 
 
 🎓 Contexto 
+
 Este proyecto ha sido desarrollado como parte de un estudio personal sobre la integración de Laravel como API Engine y la creación de interfaces de usuario de alta fidelidad sin dependencia de librerías externas pesadas.
 
 Autor:Sergio Márquez Durante
